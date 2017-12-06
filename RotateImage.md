@@ -2,18 +2,17 @@ You are given an n x n 2D matrix that represents an image. Rotate the image by 9
 
 Example
 
-`For`
+```For
 
-`a = [[1, 2, 3],`
-     `[4, 5, 6],`
-     `[7, 8, 9]]`
-`the output should be`
+a = [[1, 2, 3],
+     [4, 5, 6],
+     [7, 8, 9]]
+the output should be
 
-`rotateImage(a) =`
-    `[[7, 4, 1],`
-     `[8, 5, 2],`
-     `[9, 6, 3]]`
-`Input/Output`
+rotateImage(a) =
+    [[7, 4, 1],
+     [8, 5, 2],
+     [9, 6, 3]]```
 
 [time limit] 3000ms (cs)
 [input] array.array.integer a
